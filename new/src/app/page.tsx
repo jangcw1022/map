@@ -3,6 +3,7 @@
 import { Suspense, useCallback, useEffect, useMemo, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import RegionSelector from "@/components/RegionSelector";
+import RegionSearch from "@/components/RegionSearch";
 import CategoryChips, { type CategorySelection } from "@/components/CategoryChips";
 import RestaurantList from "@/components/RestaurantList";
 import ResultSummary, { type SortOrder } from "@/components/ResultSummary";
@@ -154,19 +155,30 @@ function HomeContent() {
       <main className="flex-grow flex flex-col w-full max-w-7xl mx-auto">
         {/* Sticky Filter Bar */}
         <div className="sticky top-[88px] z-40 bg-surface/90 backdrop-blur-md px-margin py-md border-b border-surface-container shadow-sm">
-          <RegionSelector
-            sidoCode={sidoCode}
-            sigunguCode={sigunguCode}
-            onChangeSido={(code) => {
-              setSidoCode(code);
-              setSigunguCode(null);
-              setCategory(null);
-            }}
-            onChangeSigungu={(code) => {
-              setSigunguCode(code);
-              setCategory(null);
-            }}
-          />
+          <div className="flex flex-col sm:flex-row gap-md max-w-5xl mx-auto w-full">
+            <div className="flex-1 min-w-0">
+              <RegionSelector
+                sidoCode={sidoCode}
+                sigunguCode={sigunguCode}
+                onChangeSido={(code) => {
+                  setSidoCode(code);
+                  setSigunguCode(null);
+                  setCategory(null);
+                }}
+                onChangeSigungu={(code) => {
+                  setSigunguCode(code);
+                  setCategory(null);
+                }}
+              />
+            </div>
+            <RegionSearch
+              onResolve={(resolvedSidoCode, resolvedSigunguCode) => {
+                setSidoCode(resolvedSidoCode);
+                setSigunguCode(resolvedSigunguCode);
+                setCategory(null);
+              }}
+            />
+          </div>
         </div>
 
         {/* Category Chips — 시/군/구 미선택 시 disabled */}

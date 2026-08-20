@@ -10,11 +10,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="ko" className="h-full">
       <head>
+        <link href="https://cdn.jsdelivr.net" rel="preconnect" />
         <link href="https://fonts.googleapis.com" rel="preconnect" />
         <link crossOrigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+        {/* Toss-tone geometric sans — Pretendard variable, served from jsdelivr */}
         {/* eslint-disable-next-line @next/next/no-page-custom-font -- root layout, applies to every route */}
         <link
-          href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+          href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
           rel="stylesheet"
         />
         {/* eslint-disable-next-line @next/next/no-page-custom-font -- root layout, applies to every route */}

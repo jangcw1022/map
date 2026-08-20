@@ -27,10 +27,10 @@ export default function CategoryChips({ disabled, selected, onSelect }: Props) {
               onClick={() => onSelect(slug)}
               className={
                 disabled
-                  ? "px-lg py-xs rounded-full bg-[#F2F2F0] text-outline font-label-md cursor-not-allowed opacity-50"
+                  ? "px-lg py-xs rounded-full bg-surface-container text-outline font-label-md cursor-not-allowed opacity-50"
                   : isSelected
                     ? "px-lg py-xs rounded-full bg-primary-container text-on-primary-container font-label-md transition-colors"
-                    : "px-lg py-xs rounded-full bg-[#F2F2F0] text-on-surface-variant font-label-md hover:bg-surface-container-high transition-colors"
+                    : "px-lg py-xs rounded-full bg-surface-container text-on-surface-variant font-label-md hover:bg-surface-container-high transition-colors"
               }
             >
               {label}
