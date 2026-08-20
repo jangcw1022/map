@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "rstrNm": "100년한우",
+      "rstrBhfNm": "강남구청본점",
+      "rstrAsstnNm": null,
+      "rstrClNm": "한식",
+      "rstrRoadAddr": "서울특별시 강남구 학동로45길 3",
+      "rstrLnbrAddr": "서울특별시 강남구 논현동 116-5",
+      "rstrLatPos": "37.51652366",
+      "rstrLotPos": "127.0378541"
+    },
+    {
+      "rstrNm": "100키친",
+      "rstrBhfNm": null,
+      "rstrAsstnNm": null,
+      "rstrClNm": "한식",
+      "rstrRoadAddr": "서울특별시 강남구 봉은사로18길 88",
+      "rstrLnbrAddr": "서울특별시 강남구 역삼동 619-29",
+      "rstrLatPos": "37.50099963",
+      "rstrLotPos": "127.0276344"
+    },
+    {
+      "rstrNm": "101양대창",
+      "rstrBhfNm": null,
+      "rstrAsstnNm": null,
+      "rstrClNm": "한식",
+      "rstrRoadAddr": "서울특별시 강남구 언주로98길 16",
+      "rstrLnbrAddr": "서울특별시 강남구 역삼동 700-20",
+      "rstrLatPos": "37.50487669",
+      "rstrLotPos": "127.0429996"
+    }
+  ]
+}
